@@ -1444,3 +1444,6 @@ html { -webkit-tap-highlight-color: transparent; }
 .fstrip__track img { width: 100%; height: clamp(120px, 18vw, 180px); object-fit: cover; border-radius: 6px; box-shadow: 0 10px 26px -14px rgba(0, 0, 0, .7); }
 .fstrip__track figcaption { margin-top: 8px; font-size: .68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (prefers-reduced-motion: reduce) { .fstrip { overflow-x: auto; mask: none; } .fstrip__track { animation: none; } }
+
+/* Aviso «pronto en inglés» junto al libro 3D */
+.book-note { display: block; width: fit-content; margin: 18px auto 0; padding: 8px 20px; border: 1px solid var(--gold); border-radius: 999px; background: var(--gold-pale); color: var(--wine-deep); font-family: var(--serif); font-size: 1.15rem; font-style: italic; text-align: center; position: relative; z-index: 2; }
