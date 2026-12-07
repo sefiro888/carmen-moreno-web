@@ -1447,3 +1447,9 @@ html { -webkit-tap-highlight-color: transparent; }
 
 /* Aviso «pronto en inglés» junto al libro 3D */
 .book-note { display: block; width: fit-content; margin: 18px auto 0; padding: 8px 20px; border: 1px solid var(--gold); border-radius: 999px; background: var(--gold-pale); color: var(--wine-deep); font-family: var(--serif); font-size: 1.15rem; font-style: italic; text-align: center; position: relative; z-index: 2; }
+
+/* Aviso «pronto en inglés»: más visible (cabecera, libro y pedido) */
+.en-badge { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0; padding: 10px 22px; border-radius: 999px; background: var(--gold); color: var(--night); font-family: var(--serif); font-size: 1.3rem; font-weight: 600; letter-spacing: .01em; box-shadow: 0 10px 28px -12px rgba(0, 0, 0, .6); }
+.en-badge span { font-size: .9rem; }
+.book-note { background: var(--wine); color: #fff6ea; border-color: var(--gold); font-size: 1.45rem; font-weight: 600; padding: 12px 28px; box-shadow: 0 14px 30px -16px rgba(59, 15, 25, .7); }
+.book-note--left { margin: 22px 0 0; }
